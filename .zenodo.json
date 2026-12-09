@@ -1,0 +1,12 @@
+{
+  "title": "From Shellmounds to Conservation: Zooarchaeology of Sharks and Rays in Arraial do Cabo, RJ, Brazil",
+  "upload_type": "dataset",
+  "creators": [
+    {"name": "Rapagnã, Luciano C."},
+    {"name": "Rapagnã, Jaqueline Pereira de Azeredo"},
+    {"name": "Belem, André Luis"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["zooarchaeology", "elasmobranchs", "sambaqui", "shifting baselines", "Arraial do Cabo", "vertebral centra"],
+  "description": "Data, code and figures supporting a zooarchaeological study of elasmobranch remains from the Usiminas sambaqui (Cabo Frio Island, Arraial do Cabo, Brazil) compared with contemporary records (1998–2025). This version accompanies the revision of December 2026: it corrects the data link, replaces the 33-centrum table with the 126 measured centra, documents the exclusion of one C. brevipinna centrum (348.8 cm TL) and the retention of five estimates above the species maximum (285.3–308.7 cm TL), updates sizes at birth and at maturity from Compagno (1984, 2001), and adds the scripts for Figures 3, 5 and 6. See README.md."
+}

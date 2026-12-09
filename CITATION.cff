@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "From Shellmounds to Conservation: Zooarchaeology of Sharks and Rays in Arraial do Cabo, RJ, Brazil"
+type: dataset
+authors:
+  - family-names: "Rapagnã"
+    given-names: "Luciano C."
+  - family-names: "Rapagnã"
+    given-names: "Jaqueline Pereira de Azeredo"
+  - family-names: "Belem"
+    given-names: "André Luis"
+doi: 10.5281/zenodo.20820619
+license: CC-BY-4.0
+keywords: [zooarchaeology, elasmobranchs, sambaqui, shifting baselines, Arraial do Cabo, vertebral centra]
