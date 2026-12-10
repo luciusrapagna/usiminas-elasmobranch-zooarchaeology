@@ -20,7 +20,7 @@ This release (v5, December 2026): https://doi.org/10.5281/zenodo.25066142 (v4: h
 | `code/trophic_level_permutation.py` | Exact one-sided permutation test of the trophic level of the taxa no longer reported |
 | `figures/` | Figures 3, 5 and 6 and Supplementary Figure S1 (PRISMA flow diagram) as PNG |
 
-Supplementary Table S3 (skeletal elements) will be added when completed by the authors.
+Size classes were not assigned to taxa without length equations (see the limitations in the manuscript), so there is no Supplementary Table S3.
 
 ## Methods in brief
 
