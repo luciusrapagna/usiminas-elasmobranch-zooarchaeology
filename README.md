@@ -13,9 +13,14 @@ This release (v4, December 2026): https://doi.org/10.5281/zenodo.25027912
 | `code/figure3_panels.py`, `code/figure3_compose.py` | Build Figure 3 from the original figures of Lopes et al. (2016, PLOS ONE, CC BY 4.0) |
 | `code/figure5_ontogenetic_classes.py` | Figure 5: representative centra and size estimates against size at birth and at maturity |
 | `code/figure6_body_size.py` | Figure 6: body-length estimates by taxon |
-| `figures/` | Figures 3, 5 and 6 as PNG |
+| `data/Supplementary_Table_S2_contemporary_studies.xlsx` | Contemporary studies (1998–2025) with records from the Região dos Lagos, by study and taxon, with the number of studies reporting each taxon |
+| `data/Supplementary_Table_S4_trophic_levels.xlsx` | Trophic levels (FishBase, accessed December 2026) of the archaeological and contemporary taxa |
+| `data/Supplementary_Table_S5_search_strings.docx` | Search strings used in each database |
+| `data/Search_screening_log_2026-12.xlsx` | Search re-run of December 2026: records per database, screening decisions and reasons, re-assessment of earlier studies |
+| `code/trophic_level_permutation.py` | Exact one-sided permutation test of the trophic level of the taxa no longer reported |
+| `figures/` | Figures 3, 5 and 6 and Supplementary Figure S1 (PRISMA flow diagram) as PNG |
 
-Supplementary Tables S2 (contemporary literature, 1998–2025), S3 (skeletal elements) and S4 (trophic levels) will be added when completed by the authors.
+Supplementary Table S3 (skeletal elements) will be added when completed by the authors.
 
 ## Methods in brief
 
@@ -33,6 +38,13 @@ Supplementary Tables S2 (contemporary literature, 1998–2025), S3 (skeletal ele
 4. **Large estimates retained.** Five *C. brevipinna* estimates (285.3–308.7 cm TL) exceed the species maximum by a smaller margin. They were retained and suggest individuals larger than those recorded in the literature; as regression estimates they are approximate.
 5. **Size at maturity checked against Compagno.** *C. carcharias* females 400–500 cm TL (previously 450–500); *C. brevipinna* males 159–203 and females 170–200 cm TL; *Sphyrna* centra (99.8–105.0 cm FL) are juveniles if *S. zygaena* or *S. mokarran* and cannot be assessed for *S. lewini*.
 6. **Ontogenetic classes.** The neonate/juvenile/subadult/adult labels of the previous version were replaced by comparison with published size at birth and at maturity.
+
+## Changes in version 5 (December 2026)
+
+1. **Literature review re-run** (10 December 2026) in Web of Science, SciELO and Google Scholar and restricted to the Região dos Lagos: 958 records, 26 studies included (Supplementary Figure S1, Table S2).
+2. **Table 1 updated:** seven extant archaeological taxa are still reported; five (*Carcharias taurus*, *Carcharodon carcharias*, *Lamna nasus*, *Sphyrna zygaena*, *Pristis* sp.) are not.
+3. **Trophic levels** (Table S4) and permutation test: mean TrL 4.32 (archaeological) vs 3.96 (contemporary); taxa no longer reported, mean 4.43, p = 0.11 (792 subsets).
+4. **Figure 6 final:** exact FL–TL conversion for *C. carcharias* (Kohler et al., 1996).
 
 ## Use of generative AI
 
