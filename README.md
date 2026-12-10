@@ -3,6 +3,7 @@
 Data, code and figures supporting the manuscript revised for *Environmental Archaeology: The Journal of Human Palaeoecology* (Taylor & Francis), December 2026.
 
 Zenodo concept DOI (always resolves to the latest version): https://doi.org/10.5281/zenodo.20820619
+This release (v4, December 2026): https://doi.org/10.5281/zenodo.25027912
 
 ## Contents
 
